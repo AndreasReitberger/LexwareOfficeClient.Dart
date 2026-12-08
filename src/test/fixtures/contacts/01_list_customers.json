@@ -1,0 +1,53 @@
+{
+  "request": {"method": "GET", "path": "/v1/contacts", "query": {"customer": "true", "name": "Druck", "page": "0", "size": "2"}},
+  "response": {
+    "status": 200,
+    "body": {
+      "content": [
+        {
+          "id": "e9066f04-8cc7-4616-93f8-ac9ecc8479c8",
+          "organizationId": "aa93e8a8-2aa3-470b-b914-caad8a255dd8",
+          "version": 3,
+          "roles": {"customer": {"number": 10308}},
+          "company": {
+            "name": "Druckwerk Beispiel GmbH",
+            "taxNumber": "12345/12345",
+            "vatRegistrationId": "DE123456789",
+            "allowTaxFreeInvoices": false,
+            "contactPersons": [
+              {"salutation": "Frau", "firstName": "Erika", "lastName": "Muster", "primary": true, "emailAddress": "erika@example.com", "phoneNumber": "+49 30 1234567"}
+            ]
+          },
+          "addresses": {
+            "billing": [{"supplement": "Gebäude 2", "street": "Musterstraße 1", "zip": "10115", "city": "Berlin", "countryCode": "DE"}],
+            "shipping": [{"street": "Lagerweg 5", "zip": "10117", "city": "Berlin", "countryCode": "DE"}]
+          },
+          "xRechnung": {"buyerReference": "04011000-1234512345-35", "vendorNumberAtCustomer": "70123456"},
+          "emailAddresses": {"business": ["info@example.com"]},
+          "phoneNumbers": {"business": ["+49 30 1234500"], "fax": ["+49 30 1234599"]},
+          "note": "Rechnungen per E-Mail",
+          "archived": false
+        },
+        {
+          "id": "313ac3d0-1c7a-4a4f-9a32-1b0f7b1e9a10",
+          "organizationId": "aa93e8a8-2aa3-470b-b914-caad8a255dd8",
+          "version": 1,
+          "roles": {"customer": {"number": 10309}, "vendor": {"number": 70011}},
+          "person": {"salutation": "Herr", "firstName": "Max", "lastName": "Druckmann"},
+          "addresses": {"billing": [{"street": "Hauptstraße 7", "zip": "80331", "city": "München", "countryCode": "DE"}]},
+          "emailAddresses": {"private": ["max@example.com"]},
+          "phoneNumbers": {"mobile": ["+49 170 1234567"]},
+          "archived": true
+        }
+      ],
+      "first": true,
+      "last": false,
+      "totalPages": 2,
+      "totalElements": 3,
+      "numberOfElements": 2,
+      "size": 2,
+      "number": 0,
+      "sort": [{"property": "name", "direction": "ASC", "ignoreCase": false, "nullHandling": "NATIVE", "ascending": true}]
+    }
+  }
+}

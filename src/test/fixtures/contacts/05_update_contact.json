@@ -1,0 +1,13 @@
+{
+  "request": {"method": "PUT", "path": "/v1/contacts/313ac3d0-1c7a-4a4f-9a32-1b0f7b1e9a10"},
+  "response": {
+    "status": 200,
+    "body": {
+      "id": "313ac3d0-1c7a-4a4f-9a32-1b0f7b1e9a10",
+      "resourceUri": "https://api.lexware.io/v1/contacts/313ac3d0-1c7a-4a4f-9a32-1b0f7b1e9a10",
+      "createdDate": "2026-11-02T10:00:00.000+01:00",
+      "updatedDate": "2026-12-08T09:16:00.000+01:00",
+      "version": 2
+    }
+  }
+}

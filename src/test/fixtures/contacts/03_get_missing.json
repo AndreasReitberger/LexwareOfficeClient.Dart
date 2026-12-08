@@ -1,0 +1,7 @@
+{
+  "request": {"method": "GET", "path": "/v1/contacts/00000000-0000-0000-0000-000000000000"},
+  "response": {
+    "status": 404,
+    "body": {"timestamp": "2026-12-08T09:12:00.123+01:00", "status": 404, "error": "Not Found", "path": "/v1/contacts/00000000-0000-0000-0000-000000000000", "traceId": "4b1a9f7c2d3e5f60", "message": "Not Found"}
+  }
+}

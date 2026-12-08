@@ -93,6 +93,13 @@ final class LexwareException implements Exception {
   /// HTTP status code, if a response was received.
   int? get statusCode => cause.statusCode;
 
+  /// Whether the resource was changed in the meantime (`409`, optimistic
+  /// locking): read it again and retry with the new `version`.
+  bool get isConflict => cause is RestConflictException;
+
+  /// Whether the resource does not exist (`404`).
+  bool get isNotFound => cause is RestNotFoundException;
+
   @override
   String toString() => apiError == null
       ? 'LexwareException: $cause'

@@ -1,0 +1,15 @@
+{
+  "request": {"method": "GET", "path": "/v1/contacts/313ac3d0-1c7a-4a4f-9a32-1b0f7b1e9a10"},
+  "response": {
+    "status": 200,
+    "body": {
+      "id": "313ac3d0-1c7a-4a4f-9a32-1b0f7b1e9a10",
+      "organizationId": "aa93e8a8-2aa3-470b-b914-caad8a255dd8",
+      "version": 1,
+      "roles": {"customer": {"number": 10309}},
+      "person": {"salutation": "Herr", "firstName": "Max", "lastName": "Druckmann"},
+      "addresses": {"billing": [{"street": "Hauptstraße 7", "zip": "80331", "city": "München", "countryCode": "DE"}]},
+      "archived": false
+    }
+  }
+}

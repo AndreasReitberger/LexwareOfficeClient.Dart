@@ -43,6 +43,20 @@ try {
 lex.close();
 ```
 
+### Contacts
+
+```dart
+final page = await lex.contacts(customer: true, name: 'Druck');
+final contact = await lex.contact(page.content.first.id!);
+try {
+  await lex.updateContact(contact.copyWith(note: 'Abholung im Laden'));
+} on LexwareException catch (e) when (e.isConflict) {
+  // Changed in Lexware Office in the meantime: read again and retry.
+}
+```
+
+Contacts cannot be deleted through the API, so the package offers no delete.
+
 The client keeps to the documented limit of 2 requests per second (token bucket) and retries `429` for reading requests.
 
 ## Development

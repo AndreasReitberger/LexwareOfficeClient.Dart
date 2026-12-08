@@ -19,8 +19,11 @@ export 'package:ar_rest_api_client/ar_rest_api_client.dart'
         RestUnauthorizedException,
         RestUnreachableException;
 
+export 'src/contacts/contact.dart';
+export 'src/contacts/contacts_api.dart';
 export 'src/lexware_error.dart';
 export 'src/lexware_office_client.dart';
 export 'src/lexware_page.dart';
 export 'src/lexware_profile.dart';
+export 'src/lexware_resource.dart';
 export 'src/package_info.dart';

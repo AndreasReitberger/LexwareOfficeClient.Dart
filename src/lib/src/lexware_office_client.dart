@@ -63,6 +63,29 @@ class LexwareOfficeClient {
     return checked(response).decodeObject<T>(fromJson);
   });
 
+  /// Sends [body] as JSON with [method] to [path] and converts the JSON
+  /// object of the response with [fromJson].
+  ///
+  /// Writing requests are not retried, so a resource is never created
+  /// twice.
+  Future<T> sendObject<T>(
+    RestMethod method,
+    String path,
+    Object body,
+    T Function(Map<String, dynamic> json) fromJson, {
+    Map<String, Object?>? query,
+    RestCancelToken? cancelToken,
+  }) => guard<T>(() async {
+    final response = await rest.send(
+      method,
+      path,
+      body: RestBody.json(body),
+      query: query,
+      cancelToken: cancelToken,
+    );
+    return checked(response).decodeObject<T>(fromJson);
+  });
+
   /// `GET` a paged list at [path] (`page` starts at 0).
   Future<LexwarePage<T>> getPage<T>(
     String path,
