@@ -1,0 +1,7 @@
+{
+  "request": {"method": "GET", "path": "/v1/quotations/00000000-0000-0000-0000-000000000000/document"},
+  "response": {
+    "status": 404,
+    "body": {"timestamp": "2026-12-08T18:00:00.000+01:00", "status": 404, "error": "Not Found", "path": "/v1/quotations/00000000-0000-0000-0000-000000000000/document", "traceId": "77aa00bb11cc22dd", "message": "Not Found"}
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "request": {"method": "GET", "path": "/v1/files/b26e1d73-19ff-46b1-8929-09d8d73fb816"},
+  "response": {"status": 200, "headers": {"content-type": "application/pdf"}, "body": "%PDF-1.7\n% anonymised test document\n%%EOF\n"}
+}

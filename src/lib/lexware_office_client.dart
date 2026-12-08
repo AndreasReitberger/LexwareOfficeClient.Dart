@@ -21,6 +21,7 @@ export 'package:ar_rest_api_client/ar_rest_api_client.dart'
 
 export 'src/contacts/contact.dart';
 export 'src/contacts/contacts_api.dart';
+export 'src/files/files_api.dart';
 export 'src/lexware_error.dart';
 export 'src/lexware_office_client.dart';
 export 'src/lexware_page.dart';

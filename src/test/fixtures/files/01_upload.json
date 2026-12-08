@@ -1,0 +1,4 @@
+{
+  "request": {"method": "POST", "path": "/v1/files"},
+  "response": {"status": 202, "body": {"id": "8118c402-1f20-4a1b-9fd8-8c4a8f2d1a01"}}
+}
