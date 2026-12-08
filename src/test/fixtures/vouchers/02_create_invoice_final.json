@@ -1,0 +1,4 @@
+{
+  "request": {"method": "POST", "path": "/v1/invoices", "query": {"finalize": "true"}},
+  "response": {"status": 201, "body": {"id": "a1b2c3d4-0000-4000-8000-00000000f1a1", "resourceUri": "https://api.lexware.io/v1/invoices/a1b2c3d4-0000-4000-8000-00000000f1a1", "version": 1}}
+}

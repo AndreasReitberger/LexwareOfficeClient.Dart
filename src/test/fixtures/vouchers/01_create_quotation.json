@@ -1,0 +1,4 @@
+{
+  "request": {"method": "POST", "path": "/v1/quotations"},
+  "response": {"status": 201, "body": {"id": "424f784e-1f4e-439e-8f71-19673e6d6583", "resourceUri": "https://api.lexware.io/v1/quotations/424f784e-1f4e-439e-8f71-19673e6d6583", "createdDate": "2026-12-08T17:00:00.000+01:00", "updatedDate": "2026-12-08T17:00:00.000+01:00", "version": 1}}
+}

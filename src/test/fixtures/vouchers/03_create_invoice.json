@@ -1,0 +1,4 @@
+{
+  "request": {"method": "POST", "path": "/v1/invoices"},
+  "response": {"status": 201, "body": {"id": "e9f3a5c1-6b0d-4a7e-9d42-7a1f0c3b2d10", "resourceUri": "https://api.lexware.io/v1/invoices/e9f3a5c1-6b0d-4a7e-9d42-7a1f0c3b2d10", "createdDate": "2026-12-08T17:01:00.000+01:00", "updatedDate": "2026-12-08T17:01:00.000+01:00", "version": 1}}
+}
