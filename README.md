@@ -26,6 +26,25 @@ dependencies:
       ref: main
 ```
 
+### Example
+
+```dart
+final lex = LexwareOfficeClient(apiKey: apiKey);
+try {
+  final profile = await lex.profile();
+  print(profile.companyName);
+} on LexwareException catch (e) {
+  switch (e.cause) {
+    case RestUnauthorizedException(): // wrong or revoked API key
+    case RestRateLimitedException(): // more than 2 requests per second
+    default:
+  }
+}
+lex.close();
+```
+
+The client keeps to the documented limit of 2 requests per second (token bucket) and retries `429` for reading requests.
+
 ## Development
 
 ```sh
