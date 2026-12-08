@@ -1,3 +1,15 @@
+## 0.0.3
+
+- Contacts: `contacts()` (filters email, name, number, customer, vendor;
+  paged), `contact(id)`, `createContact`, `updateContact` with optimistic
+  locking. No delete, the API does not allow it.
+- Models `Contact`, `ContactRoles`, `ContactCompany`,
+  `CompanyContactPerson`, `ContactPerson`, `ContactAddress(es)`,
+  `ContactXRechnung`, `ContactEmailAddresses`, `ContactPhoneNumbers` with
+  `validate()` for the API's write rules.
+- `LexwareResource` (result of create/update), `sendObject`,
+  `LexwareException.isConflict` and `isNotFound`.
+
 ## 0.0.2
 
 - `LexwareOfficeClient` on `ar_rest_api_client`: bearer API key, base URL

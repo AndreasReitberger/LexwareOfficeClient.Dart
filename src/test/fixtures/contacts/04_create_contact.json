@@ -1,0 +1,13 @@
+{
+  "request": {"method": "POST", "path": "/v1/contacts"},
+  "response": {
+    "status": 200,
+    "body": {
+      "id": "66196c43-baf3-4335-bfee-d610367059db",
+      "resourceUri": "https://api.lexware.io/v1/contacts/66196c43-baf3-4335-bfee-d610367059db",
+      "createdDate": "2026-12-08T09:15:00.000+01:00",
+      "updatedDate": "2026-12-08T09:15:00.000+01:00",
+      "version": 1
+    }
+  }
+}
