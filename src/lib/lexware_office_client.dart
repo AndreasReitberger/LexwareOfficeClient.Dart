@@ -5,4 +5,22 @@
 /// errors.
 library;
 
+export 'package:ar_rest_api_client/ar_rest_api_client.dart'
+    show
+        RestCancelToken,
+        RestCancelledException,
+        RestConflictException,
+        RestException,
+        RestForbiddenException,
+        RestNotFoundException,
+        RestRateLimitedException,
+        RestServerException,
+        RestTimeoutException,
+        RestUnauthorizedException,
+        RestUnreachableException;
+
+export 'src/lexware_error.dart';
+export 'src/lexware_office_client.dart';
+export 'src/lexware_page.dart';
+export 'src/lexware_profile.dart';
 export 'src/package_info.dart';
