@@ -1,2 +1,41 @@
 # LexwareOfficeClient.Dart
-The dart version of our `LexwareOfficeClient`
+
+The Dart version of our [`LexOfficeClientSharp`](https://github.com/AndreasReitberger/LexOfficeClientSharp):
+a client for the [Lexware Office](https://developers.lexware.io/docs/) (formerly lexoffice) Public API.
+
+| Package | Path | Description |
+| --- | --- | --- |
+| `lexware_office_client` | [`src/`](src/) | Contacts, quotation and invoice drafts, files |
+
+Built on [RestApiClient.Dart](https://github.com/AndreasReitberger/RestApiClient.Dart) (`ar_rest_api_client`).
+
+## Status
+
+Work in progress, see the [0.1.0 milestone](https://github.com/AndreasReitberger/LexwareOfficeClient.Dart/milestone/1).
+
+## Usage
+
+Create an API key in Lexware Office under "Public API". Until the package is published on pub.dev, add it as a git dependency:
+
+```yaml
+dependencies:
+  lexware_office_client:
+    git:
+      url: https://github.com/AndreasReitberger/LexwareOfficeClient.Dart.git
+      path: src
+      ref: main
+```
+
+## Development
+
+```sh
+cd src
+dart pub get
+dart format .
+dart analyze --fatal-infos
+dart test
+```
+
+## License
+
+Apache License 2.0, see [LICENSE](LICENSE).
