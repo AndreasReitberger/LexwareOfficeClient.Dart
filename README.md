@@ -57,6 +57,30 @@ try {
 
 Contacts cannot be deleted through the API, so the package offers no delete.
 
+### Quotation and invoice drafts
+
+```dart
+final draft = await lex.createInvoice(
+  Invoice(
+    voucherDate: DateTime.now(),
+    address: VoucherAddress.contact(contactId),
+    lineItems: [
+      VoucherLineItem.custom(
+        name: '3D print',
+        quantity: 1,
+        unitName: 'Stück',
+        unitPrice: const UnitPrice.net(42.0, taxRatePercentage: 19),
+      ),
+    ],
+    taxConditions: const TaxConditions(TaxType.net),
+    shippingConditions: ShippingConditions(ShippingType.delivery, shippingDate: DateTime.now()),
+  ),
+);
+final link = LexwareDeepLinks().invoiceEdit(draft.id); // open in Lexware Office
+```
+
+Vouchers are created as drafts. `finalize: true` assigns a number and locks the voucher, so pass it only when the user explicitly asks for it.
+
 The client keeps to the documented limit of 2 requests per second (token bucket) and retries `429` for reading requests.
 
 ## Development

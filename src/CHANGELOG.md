@@ -1,3 +1,14 @@
+## 0.0.4
+
+- Quotations and invoices: `createQuotation`, `createInvoice` (drafts unless
+  `finalize: true` is passed explicitly), `quotation(id)`, `invoice(id)`.
+- Models `Quotation`, `Invoice`, `VoucherAddress` (contact or manual),
+  `VoucherLineItem` (custom, text), `UnitPrice` (net/gross), `TotalPrice`,
+  `TaxAmount`, `TaxConditions` (`TaxType`), `PaymentConditions`,
+  `ShippingConditions` with `validate()` before sending.
+- `voucherList()` filtered by `VoucherType` and `VoucherStatus`.
+- `LexwareDeepLinks` to open vouchers and contacts in the web app.
+
 ## 0.0.3
 
 - Contacts: `contacts()` (filters email, name, number, customer, vendor;

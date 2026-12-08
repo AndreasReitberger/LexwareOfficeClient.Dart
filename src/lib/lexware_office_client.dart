@@ -27,3 +27,8 @@ export 'src/lexware_page.dart';
 export 'src/lexware_profile.dart';
 export 'src/lexware_resource.dart';
 export 'src/package_info.dart';
+export 'src/vouchers/deep_links.dart';
+export 'src/vouchers/sales_vouchers.dart';
+export 'src/vouchers/voucher_list.dart';
+export 'src/vouchers/voucher_parts.dart';
+export 'src/vouchers/vouchers_api.dart';
