@@ -1,0 +1,4 @@
+{
+  "request": {"method": "GET", "path": "/v1/invoices/a1b2c3d4-0000-4000-8000-00000000f1a1/document"},
+  "response": {"status": 200, "body": {"documentFileId": "b26e1d73-19ff-46b1-8929-09d8d73fb816"}}
+}

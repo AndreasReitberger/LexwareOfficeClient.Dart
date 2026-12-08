@@ -1,3 +1,11 @@
+## 0.0.5
+
+- `uploadVoucherFile` (`POST /v1/files`, multipart, `type=voucher`) with
+  checks for empty files, the 5 MB limit and the content type (PDF, JPEG,
+  PNG, XML).
+- `renderInvoiceDocument`, `renderQuotationDocument`, `downloadFile`
+  (`LexwareFile`, progress) and the shortcuts `invoicePdf`, `quotationPdf`.
+
 ## 0.0.4
 
 - Quotations and invoices: `createQuotation`, `createInvoice` (drafts unless

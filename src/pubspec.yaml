@@ -1,6 +1,6 @@
 name: lexware_office_client
 description: "Dart client for the Lexware Office (formerly lexoffice) Public API: contacts, quotations, invoices and files."
-version: 0.0.4
+version: 0.0.5
 repository: https://github.com/AndreasReitberger/LexwareOfficeClient.Dart
 publish_to: none
 

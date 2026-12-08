@@ -79,6 +79,13 @@ final draft = await lex.createInvoice(
 final link = LexwareDeepLinks().invoiceEdit(draft.id); // open in Lexware Office
 ```
 
+Upload the detailed calculation as a voucher file, or download the PDF of a finalized voucher:
+
+```dart
+final fileId = await lex.uploadVoucherFile(pdfBytes, filename: 'Kalkulation.pdf');
+final pdf = await lex.invoicePdf(invoiceId); // finalized invoices only
+```
+
 Vouchers are created as drafts. `finalize: true` assigns a number and locks the voucher, so pass it only when the user explicitly asks for it.
 
 The client keeps to the documented limit of 2 requests per second (token bucket) and retries `429` for reading requests.
